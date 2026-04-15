@@ -2,29 +2,29 @@
 
 - [Home](Home)
 - [Course Outline]
-- [Claude Code Overview](claude-code-overview)
-  - [How It Works](How-GitHub-Copilot-Generates-and-Delivers-Code-Suggestions)
-  - [Subscriptions](Subscriptions)
-- [IDE Integration](IDE-Integration)
-  - [Visual Studio Code](Visual-Studio-Code)
-  - [Visual Studio](Visual-Studio)
-  - [JetBrains IDEs](JetBrains-IDEs)
-  - [Vim/NeoVim](Vim-and-NeoVim)
-  - [Azure Data Studio](Azure-Data-Studio)
-  - [Xcode](Xcode)
-- [GitHub Copilot Chat](GitHub-Copilot-Chat)
-  - [Prompt Engineering](Prompt-Engineering)
-- [Your AI Pair Programmer](GitHub-Copilot-is-Your-AI-Pair-Programmer)
+- [Overview](claude-code-overview)
+  - [Claude Platform]( Suggestions)
+  - [Subscriptions]
+- [IDE Integration]
+  - [Visual Studio Code]
+  - [Visual Studio]
+  - [JetBrains IDEs]
+  - [Vim/NeoVim]
+  - [Azure Data Studio]
+  - [Xcode]
+- [GitHub Copilot Chat]
+  - [Prompt Engineering]
+- [Your AI Pair Programmer]
 - Activities
-  - [GitHub Copilot Chat](Activity-‐-GitHub-Copilot-Chat)
-  - [Markdown](Activity-‐-Markdown)
-  - [Database Generation](Activity-‐-Database)
-  - [Code Generation (Java)](Activity-‐-Generating-Java-Code)
-  - [Code Improvement (Java)](Activity-‐-Improving-Java-Code)
-  - [SOLID Code (Java)](Activity-‐-Writing-SOLID-Java-Code)
-  - [Unit Tests (Java)](Activity-‐-Generating-Java-Unit-Tests)
-  - [Code Generation (Python)](Activity-‐-Generating-Python-Code)
-  - [Pull Requests (Github.com)](Activity-‐-Pull-Requests)
-- [Troubleshooting](Troubleshooting)
-- [Privacy and Safety](Privacy-and-Safety)
-- [Conclusion](Conclusion)
+  - [GitHub Copilot Chat]
+  - [Markdown]
+  - [Database Generation]
+  - [Code Generation (Java)]
+  - [Code Improvement (Java)]
+  - [SOLID Code (Java)]
+  - [Unit Tests (Java)]
+  - [Code Generation (Python)]
+  - [Pull Requests (Github.com)]
+- [Troubleshooting]
+- [Privacy and Safety]
+- [Conclusion]
