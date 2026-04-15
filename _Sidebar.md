@@ -1,8 +1,8 @@
 ## Table of contents
 
-- [GitHub Copilot for Developers](Home)
-- [Course Outline](Course-Outline)
-- [GitHub Copilot Overview](GitHub-Copilot-Overview)
+- [Claude Code for Developers](Home)
+- [Course Outline]
+- [Claude Code Overview](claude-code-overview)
   - [How It Works](How-GitHub-Copilot-Generates-and-Delivers-Code-Suggestions)
   - [Subscriptions](Subscriptions)
 - [IDE Integration](IDE-Integration)
