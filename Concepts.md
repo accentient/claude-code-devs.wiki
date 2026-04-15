@@ -1,4 +1,5 @@
-## Models (The intelligence)
+## Models
+`The intelligence`
 
 Core LLMs from Anthropic.
 
@@ -15,7 +16,8 @@ Key characteristics:
 - strong reasoning performance
 
 
-## Interfaces (How you access Claude)
+## Interfaces
+`How you access Claude`
 
 | Interface | Description | Examples |
 |----------|-------------|----------|
@@ -24,7 +26,7 @@ Key characteristics:
 | API | programmatic access to models | backend services, automation |
 | IDE integrations | editor-based assistance | See below |
 
-### IDE & Editor Integrations
+## IDE & Editor Integrations
 
 | IDE / Editor | Integration Type | Notes |
 |-------------|------------------|------|
@@ -38,7 +40,8 @@ Key characteristics:
 | Vim / Neovim | community plugins | strong niche among advanced users |
 | Emacs | community plugins | smaller but dedicated user base |
 
-## Product Experiences (What the AI is optimized to do)
+## Product Experiences
+`What the AI is optimized to do`
 
 Claude Code fits here.
 
