@@ -4,7 +4,7 @@
 - [Course Outline]
 - [Overview](Overview)
   - [Concepts](Concepts)
-  - [Usage Patterns](Usage Patterns)
+  - [Usage Patterns](Usage-Patterns)
   - [Subscriptions]
 - [IDE Integration]
   - [Visual Studio Code]
