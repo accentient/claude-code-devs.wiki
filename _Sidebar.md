@@ -2,8 +2,8 @@
 
 - [Home](Home)
 - [Course Outline]
-- [Overview](claude-code-overview)
-  - [Claude Platform]( Suggestions)
+- [Overview](Overview)
+  - [Claude Platform](Platform)
   - [Subscriptions]
 - [IDE Integration]
   - [Visual Studio Code]
