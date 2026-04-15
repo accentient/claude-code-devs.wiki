@@ -3,7 +3,7 @@
 - [Home](Home)
 - [Course Outline]
 - [Overview](Overview)
-  - [Claude Platform](Platform)
+  - [Platform](Platform)
   - [Subscriptions]
 - [IDE Integration]
   - [Visual Studio Code]
