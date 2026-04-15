@@ -57,22 +57,3 @@ Note: Some IDE environments (for example VS Code with GitHub Copilot Chat) may a
 | Claude Chat | General writing, reasoning, analysis | Web, Mobile |
 | Claude Code | Software development workflows | IDE, CLI, API, Web tools |
 | Agents / tool workflows | Multi-step automation and reasoning | API, Integrations |
-
-## How a Scrum Team would use Claude
-
-Claude Code is not a separate client like the web or mobile app. It is a developer-focused capability accessed through IDEs, CLI tools, web interfaces, and APIs.
-
-| Role | Primary Claude Interface | How They Use It | Example Outcomes |
-|------|--------------------------|-----------------|------------------|
-| Product Owner | Web app, collaboration tools | Refine user stories, acceptance criteria, summarize research, identify gaps | Clearer backlog items, better-defined acceptance criteria |
-| Scrum Master | Web app, collaboration tools | Generate retrospective questions, facilitation ideas, summarize team feedback | Improved retrospectives, clearer team insights |
-| Developers (incl. testers, UI, DB) | IDE integrations, CLI, web app | Write and refactor code, generate tests, draft SQL, improve UI text, explore edge cases, understand unfamiliar code | Faster development, improved code quality, broader test coverage |
-| Whole team | Claude Code via IDEs, CLI, connected tools | Understand repository, propose multi-file changes, interact with git, issues, and internal systems | Shared AI-assisted development workflow |
-| DevOps / pipeline workflows | API, CLI, CI/CD integrations | Generate release notes, summarize pull requests, automate documentation, assist build and deployment workflows | Reduced manual effort, consistent outputs, faster pipelines |
-
-Key development capabilities commonly associated with Claude Code include:
-- Repository understanding
-- Multi-file refactoring
-- Test generation
-- Architecture explanation
-- DevOps workflow assistance
