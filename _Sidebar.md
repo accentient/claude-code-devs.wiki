@@ -3,7 +3,7 @@
 - [Home](Home)
 - [Course Outline]
 - [Overview](Overview)
-  - [Platform](Platform)
+  - [Concepts](Concepts)
   - [Subscriptions]
 - [IDE Integration]
   - [Visual Studio Code]
