@@ -1,5 +1,3 @@
-## Overview
-
 **Claude Code** is part of the Claude AI family developed by **Anthropic**, a company focused on building reliable and safe AI systems. Claude has evolved from a general chatbot into a powerful coding assistant capable of understanding large codebases and supporting real-world software development tasks.
 
 ## Timeline
