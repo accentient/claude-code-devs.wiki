@@ -1,6 +1,6 @@
 ## Table of contents
 
-- [Claude Code for Developers](Home)
+- [Home](Home)
 - [Course Outline]
 - [Claude Code Overview](claude-code-overview)
   - [How It Works](How-GitHub-Copilot-Generates-and-Delivers-Code-Suggestions)
