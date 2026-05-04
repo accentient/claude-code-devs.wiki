@@ -4,6 +4,7 @@
 - [Course Outline]
 - [Overview](Overview)
   - [Concepts](Concepts)
+  - [Glossary](Glossary)
   - [Usage Patterns](Usage-Patterns)
   - [Subscriptions]
 - [IDE Integration]
