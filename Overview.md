@@ -31,3 +31,5 @@ Claude Code reflects the shift toward **AI-assisted software engineering**, wher
 
 ## Summary
 Claude Code represents the evolution of large language models into practical engineering tools. Anthropic’s focus on safety and reliability has positioned Claude as a strong option for enterprise software development environments.
+
+Visit the [Claude Code Changelog](https://code.claude.com/docs/en/changelog) to keep up with all the changes.
