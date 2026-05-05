@@ -1,5 +1,3 @@
-# Installation & Setup
-
 This page gets you ready to start working with Claude Code.
 
 ### Objective
