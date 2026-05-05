@@ -19,6 +19,8 @@
 - [Your AI Pair Programmer]
 - [Activities](Activities)
   - [Installation and Setup](Installation and Setup)
+  - [Installation and Setup](Installation and Setup)
+  - [Installation and Setup](Installation and Setup)
   - [Markdown]
   - [Database Generation]
   - [Code Generation (Java)]
