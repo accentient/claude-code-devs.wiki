@@ -17,7 +17,7 @@
 - [GitHub Copilot Chat]
   - [Prompt Engineering]
 - [Your AI Pair Programmer]
-- Activities
+- [Activities](Activities)
   - [GitHub Copilot Chat]
   - [Markdown]
   - [Database Generation]
