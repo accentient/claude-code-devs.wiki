@@ -18,7 +18,7 @@
   - [Prompt Engineering]
 - [Your AI Pair Programmer]
 - [Activities](Activities)
-  - [GitHub Copilot Chat]
+  - [Introduction & Setup](Introduction)
   - [Markdown]
   - [Database Generation]
   - [Code Generation (Java)]
