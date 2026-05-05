@@ -18,7 +18,7 @@
   - [Prompt Engineering]
 - [Your AI Pair Programmer]
 - [Activities](Activities)
-  - [Installation & Setup](Installation & Setup)
+  - [Installation and Setup](Installation and Setup)
   - [Markdown]
   - [Database Generation]
   - [Code Generation (Java)]
