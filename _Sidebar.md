@@ -19,7 +19,7 @@
 - [Your AI Pair Programmer]
 - [Activities](Activities)
   - [Installation and Setup](Installation-and-Setup)
-  - [Markdown]
+  - [Chatting with Claude](Chatting-with-Claude)
   - [Database Generation]
   - [Code Generation (Java)]
   - [Code Improvement (Java)]
