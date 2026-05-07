@@ -6,7 +6,7 @@ Set up your environment and run your first interaction.
 
 ## Prerequisites
 
-- Anthropic account with Claude Code access (Pro minimum; Max recommended for sustained use during class)
+- Anthropic account with Claude Code [plan](https://support.claude.com/en/articles/11049762-choosing-a-claude-plan) (Pro minimum; Max recommended for sustained use during class)
 - Familiarity with Visual Studio Code
 - Familiarity with coding in any language
 
