@@ -1,7 +1,7 @@
 ## Table of contents
 
 - [Home](Home)
-- [Course Outline]
+- [Course Outline](Course-Outline)
 - [Overview](Overview)
   - [Concepts](Concepts)
   - [Glossary](Glossary)
