@@ -44,7 +44,14 @@ Claude Desktop is the standalone chat app for Claude — useful for brainstormin
 3. Ask: `When was this model trained?`
 4. Ask: `Say hello in three languages. One must be Klingon` to confirm responses come back cleanly.
 5. Browse to https://claude.ai/settings/billing and verify your **plan**.
+
+   Which plan are you on? ____________________________________________________________________________________________________________________________
+   Which model did you choose? _______________________________________________________________________________________________________________________
+
 6. Browse to https://claude.ai/settings/usage and see your **usage**. Bookmark this page.
+
+   Which is your current usage? ______________________________________________________________________________________________________________________
+   Which model did you choose? _______________________________________________________________________________________________________________________
 
 #### Visual Studio Code
 
