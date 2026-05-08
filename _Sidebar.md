@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [Course Outline](Course-Outline)
-- [Overview](Overview)
+- [Claude Code Overview](Overview)
   - [Concepts](Concepts)
   - [Glossary](Glossary)
   - [Usage Patterns](Usage-Patterns)
