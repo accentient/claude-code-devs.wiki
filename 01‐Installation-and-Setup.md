@@ -46,12 +46,10 @@ Claude Desktop is the standalone chat app for Claude — useful for brainstormin
 5. Browse to https://claude.ai/settings/billing and verify your **plan**.
 
    Which plan are you on? ____________________________________________________________________________________________________________________________
-   Which model did you choose? _______________________________________________________________________________________________________________________
 
 6. Browse to https://claude.ai/settings/usage and see your **usage**. Bookmark this page.
 
    Which is your current usage? ______________________________________________________________________________________________________________________
-   Which model did you choose? _______________________________________________________________________________________________________________________
 
 #### Visual Studio Code
 
@@ -68,4 +66,5 @@ Claude Desktop is the standalone chat app for Claude — useful for brainstormin
 9. Select `/exit` to end the session.
 - When you exit, Claude Code prints a session ID you can use to resume the conversation later with `claude --resume <id>`. Sessions are stored locally so you can pick up where you left off with full context intact.
 
- 
+## Retrospective
+You've installed and verified all three Claude interfaces, confirmed your plan and usage limits, and run your first interactions with Claude in both a chat app and a code editor. Your environment is ready for hands-on agentic work.
