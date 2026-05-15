@@ -30,7 +30,7 @@ The Claude Code extension brings Claude directly into Visual Studio Code, so you
 #### Download and install Claude Desktop
 Claude Desktop is the standalone chat app for Claude — useful for brainstorming, asking questions, and working through ideas outside of a codebase, whereas the VS Code extension is where Claude actually edits your project files.
 
-1. Go to https://claude.ai/download and download the correct installer.
+1. Go to https://claude.com/download and download the correct installer.
 2. Run the installer and accept the defaults.
 3. Launch **Claude** from the Start menu.
 4. Sign in with your Claude.ai subscription.
