@@ -79,8 +79,6 @@ Different models consume your usage at different rates, with more powerful model
 4. Give the same prompt.
 5. Switch models again and give the same prompt.  Compare speed and content.
 
-# HERE
-
 ## Checking Your Usage
 
 Different models consume your usage allowance at different rates. Knowing where you stand helps you pace your work during the class.
@@ -92,16 +90,10 @@ Different models consume your usage allowance at different rates. Knowing where 
 
    When does the usage reset? __________________________________________________________________________________________________
 
-3. In the terminal, run `claude` and type `/status` to see session token info.
-4. Type `/cost` to see the estimated cost of the current session.
+3. In the terminal, run `claude`.
+4. Enter `/usage` to show session cost, plan usage, and activity stats.
 5. Exit with `/exit`.
 
-## Choosing the Right Interface
+## Retrospective
 
-A quick rule of thumb:
-
-- **Claude Desktop** for thinking, planning, drafting prose, asking general questions.
-- **VS Code extension** for working with project files, reviewing diffs, multi-step coding tasks.
-- **Terminal CLI** for scripted workflows, quick one-off questions inside an existing terminal session, and resuming prior sessions.
-
-You'll use all three throughout the course, often within the same task.
+You now have three Claude Code surfaces: Claude Desktop (Chat for planning, Cowork for hands-off tasks, Code for visual diffs), VS Code extension (integrated workflow with inline diffs), and Terminal CLI (agentic work and scripting). Pick the right tool for each task, and you'll often use multiple within the same workflow.
