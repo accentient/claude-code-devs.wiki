@@ -53,7 +53,7 @@ Different models consume your usage at different rates, with more powerful model
 1. Click the model selector near the prompt input.
 2. Switch to a different model.
 
-   Which model did you choose? _______________________________________________________________________________________________________________________
+   Which model did you choose? _________________________________________________________________________________________________
 
 3. Prompt: `Write a limerick about agentic AI.`
 4. Switch models again and give the same prompt. Compare speed and content.
@@ -63,7 +63,7 @@ Different models consume your usage at different rates, with more powerful model
 1. In the **Claude Code** tab, enter `/model`.
 2. Switch to a different model.
 
-   Which model did you choose? _______________________________________________________________________________________________________________________
+   Which model did you choose? _________________________________________________________________________________________________
 
 3. Give the same prompt.
 4. Switch models again and give the same prompt.  Compare speed and content.
@@ -74,7 +74,7 @@ Different models consume your usage at different rates, with more powerful model
 2. Run `claude`.
 3. Type `/model` and select a different model.
 
-   Which model did you choose? _______________________________________________________________________________________________________________________
+   Which model did you choose? _________________________________________________________________________________________________
 
 4. Give the same prompt.
 5. Switch models again and give the same prompt.  Compare speed and content.
@@ -88,9 +88,9 @@ Different models consume your usage allowance at different rates. Knowing where 
 1. Open the usage page you bookmarked: https://claude.ai/settings/usage
 2. Note your current usage percentage.
 
-   What is your current use (%)? _______________________________________________________________________________________________________________________
+   What is your current use (%)? _______________________________________________________________________________________________
 
-   When does the usage reset? ________________________________________________________________________________________________________________________
+   When does the usage reset? __________________________________________________________________________________________________
 
 3. In the terminal, run `claude` and type `/status` to see session token info.
 4. Type `/cost` to see the estimated cost of the current session.
