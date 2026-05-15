@@ -45,11 +45,11 @@ Claude Desktop is the standalone chat app for Claude — useful for brainstormin
 4. Ask: `Say hello in three languages. One must be Klingon` to confirm responses come back cleanly.
 5. Browse to https://claude.ai/settings/billing and verify your **plan**.
 
-   Which plan are you on? ________________________________________________________________
+   Which plan are you on? ___________________________________________________________________________
 
 6. Browse to https://claude.ai/settings/usage and see your **usage**. Bookmark this page.
 
-   Which is your current usage? ______________________________________________________________________________________________________________
+   Which is your current usage? _________________________________________________________________________________________
 
 #### Visual Studio Code
 
