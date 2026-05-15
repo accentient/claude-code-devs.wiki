@@ -49,7 +49,7 @@ Claude Desktop is the standalone chat app for Claude — useful for brainstormin
 
 6. Browse to https://claude.ai/settings/usage and see your **usage**. Bookmark this page.
 
-   Which is your current usage? ___________________________________________________________________________________________________
+   Which is your current usage? _________________________________________________________________________________________________
 
 #### Visual Studio Code
 
